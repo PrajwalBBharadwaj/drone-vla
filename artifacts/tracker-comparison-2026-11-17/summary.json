@@ -1,0 +1,3493 @@
+{
+  "protocol": "box_initialized_tracking_v1",
+  "settings": {
+    "trackers": [
+      "current",
+      "csrt",
+      "mil"
+    ],
+    "seed": 42,
+    "repeats": 3,
+    "threads": 1,
+    "opencv": "4.11.0",
+    "numpy": "2.0.2",
+    "python": "3.9.6",
+    "platform": "macOS-14.5-arm64-arm-64bit",
+    "synthetic": true,
+    "frame_count": 60
+  },
+  "overall": {
+    "current": {
+      "updates": 1593,
+      "visible_updates": 1497,
+      "absent_updates": 96,
+      "mean_iou_visible": 0.9616849770904703,
+      "success_iou50_visible": 0.9839679358717435,
+      "center_precision20_visible": 0.9158316633266533,
+      "center_precision20_reported": 0.9307535641547862,
+      "center_error_px_median_reported": 0.016484495844139878,
+      "availability": 0.9246704331450094,
+      "visible_availability": 0.9839679358717435,
+      "false_positive_absent": 0.0,
+      "latency_ms_p50": 2.329417,
+      "latency_ms_p95": 5.6154746,
+      "recovery_episodes": 6,
+      "recovered_episodes": 6,
+      "failed_recovery_episodes": 0,
+      "recovery_frames_median": 2.0
+    },
+    "csrt": {
+      "updates": 1593,
+      "visible_updates": 1497,
+      "absent_updates": 96,
+      "mean_iou_visible": 0.6746826166488437,
+      "success_iou50_visible": 0.8837675350701403,
+      "center_precision20_visible": 0.7695390781563126,
+      "center_precision20_reported": 0.8590604026845637,
+      "center_error_px_median_reported": 8.90224690738243,
+      "availability": 0.8418079096045198,
+      "visible_availability": 0.8957915831663327,
+      "false_positive_absent": 0.0,
+      "latency_ms_p50": 20.192708,
+      "latency_ms_p95": 21.7745502,
+      "recovery_episodes": 6,
+      "recovered_episodes": 0,
+      "failed_recovery_episodes": 6,
+      "recovery_frames_median": null
+    },
+    "mil": {
+      "updates": 1593,
+      "visible_updates": 1497,
+      "absent_updates": 96,
+      "mean_iou_visible": 0.8315893678957106,
+      "success_iou50_visible": 0.9285237140948563,
+      "center_precision20_visible": 0.8750835003340013,
+      "center_precision20_reported": 0.8750835003340013,
+      "center_error_px_median_reported": 2.236067977499782,
+      "availability": 1.0,
+      "visible_availability": 1.0,
+      "false_positive_absent": 1.0,
+      "latency_ms_p50": 16.018542,
+      "latency_ms_p95": 17.957066199999996,
+      "recovery_episodes": 6,
+      "recovered_episodes": 6,
+      "failed_recovery_episodes": 0,
+      "recovery_frames_median": 4.5
+    }
+  },
+  "runs": [
+    {
+      "sequence": "translation",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 2.916333,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9993883772689691,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.001978177110697128,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.274375,
+        "latency_ms_p95": 2.5031962,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 18.183583,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7491414948666366,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 9.999999999999973,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 19.825875,
+        "latency_ms_p95": 21.4143878,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.337625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9550648898746295,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.41421356237309,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.663208,
+        "latency_ms_p95": 16.702920599999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.118875,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9993883772689691,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.001978177110697128,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.323583,
+        "latency_ms_p95": 5.952350599999965,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.524625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7491414948666366,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 9.999999999999973,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 19.969208,
+        "latency_ms_p95": 21.663296199999998,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.119791,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9743962720123992,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.9999999999999964,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.848042,
+        "latency_ms_p95": 16.8480458,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.177667,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9993883772689691,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.001978177110697128,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.310417,
+        "latency_ms_p95": 2.6112954999999998,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.318584,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7491414948666366,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 9.999999999999973,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.059708,
+        "latency_ms_p95": 21.223953799999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "translation",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.671833,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Textured target translates across a stationary textured background."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9564525416136718,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.41421356237309,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.744166,
+        "latency_ms_p95": 16.4045953,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.122625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9998919331925179,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.0005730800160607385,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.282584,
+        "latency_ms_p95": 2.4535673,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.441041,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8196611546197402,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 6.7268120235368585,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.145708,
+        "latency_ms_p95": 21.5980369,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.174,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.960012273756318,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.4142135623730723,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.849666,
+        "latency_ms_p95": 16.9148205,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.539666,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9998919331925179,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.0005730800160607385,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.147417,
+        "latency_ms_p95": 2.3993048,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.445334,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8196611546197402,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 6.7268120235368585,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.153375,
+        "latency_ms_p95": 20.7797253,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 4.962333,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9434959723251238,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 2.236067977499782,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.683042,
+        "latency_ms_p95": 17.071787499999992,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.274292,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9998919331925179,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.0005730800160607385,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.14775,
+        "latency_ms_p95": 2.3394706,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.50125,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8196611546197402,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 6.7268120235368585,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.233041,
+        "latency_ms_p95": 21.535912500000002,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "camera_pan",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.247875,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Whole scene pans horizontally, including the target."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9793124127680595,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.9999999999999964,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.957959,
+        "latency_ms_p95": 18.5356797,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.046209,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9803388415107624,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.1173216861731667,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.57125,
+        "latency_ms_p95": 3.0515,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.317667,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.6630665416156133,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.6949152542372882,
+        "center_precision20_reported": 0.6949152542372882,
+        "center_error_px_median_reported": 18.44586674569672,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.668042,
+        "latency_ms_p95": 22.4971161,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.3115,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.6619991735464923,
+        "success_iou50_visible": 0.8135593220338984,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.5811388300841724,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.282583,
+        "latency_ms_p95": 18.201262500000002,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.309625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9803388415107624,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.1173216861731667,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.453875,
+        "latency_ms_p95": 2.6845798,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.349875,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.6630665416156133,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.6949152542372882,
+        "center_precision20_reported": 0.6949152542372882,
+        "center_error_px_median_reported": 18.44586674569672,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.377125,
+        "latency_ms_p95": 21.321346099999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.0575,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.6616613483736498,
+        "success_iou50_visible": 0.8135593220338984,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.5811388300841802,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.965375,
+        "latency_ms_p95": 16.8774753,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.0615,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9803388415107624,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.1173216861731667,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.436958,
+        "latency_ms_p95": 2.6453880999999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.299,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.6630665416156133,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.6949152542372882,
+        "center_precision20_reported": 0.6949152542372882,
+        "center_error_px_median_reported": 18.44586674569672,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.362333,
+        "latency_ms_p95": 20.8690881,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "scale_change",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.483583,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target grows gradually by 50 percent around its fixed center."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.6619991735464923,
+        "success_iou50_visible": 0.8135593220338984,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.5811388300841724,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 17.173,
+        "latency_ms_p95": 19.192949999999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.266375,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9993321254055791,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.016797836974299124,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.292917,
+        "latency_ms_p95": 2.635941699999999,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.368333,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7148168559650991,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.9661016949152542,
+        "center_precision20_reported": 0.9661016949152542,
+        "center_error_px_median_reported": 11.236102527122114,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 19.977792,
+        "latency_ms_p95": 21.896950599999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.118042,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8293912925992867,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 7.071067811865468,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.002375,
+        "latency_ms_p95": 16.863695799999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.216625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9993321254055791,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.016797836974299124,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.157375,
+        "latency_ms_p95": 2.4266291999999994,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 17.978125,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7148168559650991,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.9661016949152542,
+        "center_precision20_reported": 0.9661016949152542,
+        "center_error_px_median_reported": 11.236102527122114,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.028125,
+        "latency_ms_p95": 21.6876167,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 4.985291,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7552055451271233,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 10.770329614269025,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.042667,
+        "latency_ms_p95": 17.4893994,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.257042,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9993321254055791,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.016797836974299124,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.233625,
+        "latency_ms_p95": 2.3734208999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.62325,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7148168559650991,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.9661016949152542,
+        "center_precision20_reported": 0.9661016949152542,
+        "center_error_px_median_reported": 11.236102527122114,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 19.9675,
+        "latency_ms_p95": 20.5679047,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "partial_occlusion",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.326584,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "A stripe temporarily occludes part of the moving target; full target extent is scored."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8056915109490064,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 9.486832980505131,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.186708,
+        "latency_ms_p95": 17.3406795,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.144042,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.9994552917651255,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.012625413230365326,
+        "availability": 0.7966101694915254,
+        "visible_availability": 1.0,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.245875,
+        "latency_ms_p95": 8.650092299999999,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 0.0
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.269125,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.2849925436517762,
+        "success_iou50_visible": 0.3617021276595745,
+        "center_precision20_visible": 0.3191489361702128,
+        "center_precision20_reported": 0.8823529411764706,
+        "center_error_px_median_reported": 6.264982043070822,
+        "availability": 0.288135593220339,
+        "visible_availability": 0.3617021276595745,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.393042,
+        "latency_ms_p95": 21.4891119,
+        "recovery_episodes": 1,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 1,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.304334,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.7715856375211099,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 12.806248474865697,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": 1.0,
+        "latency_ms_p50": 16.445584,
+        "latency_ms_p95": 17.5378917,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 0.0
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.069375,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.9994552917651255,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.012625413230365326,
+        "availability": 0.7966101694915254,
+        "visible_availability": 1.0,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.199041,
+        "latency_ms_p95": 8.5876916,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 0.0
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.380542,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.2849925436517762,
+        "success_iou50_visible": 0.3617021276595745,
+        "center_precision20_visible": 0.3191489361702128,
+        "center_precision20_reported": 0.8823529411764706,
+        "center_error_px_median_reported": 6.264982043070822,
+        "availability": 0.288135593220339,
+        "visible_availability": 0.3617021276595745,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.452125,
+        "latency_ms_p95": 20.3071958,
+        "recovery_episodes": 1,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 1,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 4.858083,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.7427391499620024,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 15.811388300841879,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": 1.0,
+        "latency_ms_p50": 16.026333,
+        "latency_ms_p95": 17.0534417,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 0.0
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.079041,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.9994552917651255,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.012625413230365326,
+        "availability": 0.7966101694915254,
+        "visible_availability": 1.0,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.260709,
+        "latency_ms_p95": 9.0354045,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 0.0
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 49.636375,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.2849925436517762,
+        "success_iou50_visible": 0.3617021276595745,
+        "center_precision20_visible": 0.3191489361702128,
+        "center_precision20_reported": 0.8823529411764706,
+        "center_error_px_median_reported": 6.264982043070822,
+        "availability": 0.288135593220339,
+        "visible_availability": 0.3617021276595745,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.628417,
+        "latency_ms_p95": 20.507533000000002,
+        "recovery_episodes": 1,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 1,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "full_occlusion_reappear",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.451792,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target is fully hidden for part of the sequence, then reappears."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 47,
+        "absent_updates": 12,
+        "mean_iou_visible": 0.9066021804063352,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 4.472135954999564,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": 1.0,
+        "latency_ms_p50": 16.230959,
+        "latency_ms_p95": 18.9356042,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 0.0
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.266833,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.7911904240135752,
+        "success_iou50_visible": 0.7948717948717948,
+        "center_precision20_visible": 0.7948717948717948,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.058316117651582296,
+        "availability": 0.5254237288135594,
+        "visible_availability": 0.7948717948717948,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.575875,
+        "latency_ms_p95": 6.255012499999999,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 4.0
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.278666,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.2790681760406386,
+        "success_iou50_visible": 0.3076923076923077,
+        "center_precision20_visible": 0.358974358974359,
+        "center_precision20_reported": 0.8235294117647058,
+        "center_error_px_median_reported": 11.335784048754633,
+        "availability": 0.288135593220339,
+        "visible_availability": 0.4358974358974359,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.417167,
+        "latency_ms_p95": 20.4761538,
+        "recovery_episodes": 1,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 1,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.277583,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.42723260956025416,
+        "success_iou50_visible": 0.28205128205128205,
+        "center_precision20_visible": 0.2564102564102564,
+        "center_precision20_reported": 0.2564102564102564,
+        "center_error_px_median_reported": 27.459060435491956,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": 1.0,
+        "latency_ms_p50": 12.618708,
+        "latency_ms_p95": 17.859992,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 10.0
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.169875,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.7911904240135752,
+        "success_iou50_visible": 0.7948717948717948,
+        "center_precision20_visible": 0.7948717948717948,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.058316117651582296,
+        "availability": 0.5254237288135594,
+        "visible_availability": 0.7948717948717948,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.565583,
+        "latency_ms_p95": 6.1674667,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 4.0
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.253875,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.2790681760406386,
+        "success_iou50_visible": 0.3076923076923077,
+        "center_precision20_visible": 0.358974358974359,
+        "center_precision20_reported": 0.8235294117647058,
+        "center_error_px_median_reported": 11.335784048754633,
+        "availability": 0.288135593220339,
+        "visible_availability": 0.4358974358974359,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.445,
+        "latency_ms_p95": 20.0853295,
+        "recovery_episodes": 1,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 1,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.278959,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.44404145931425815,
+        "success_iou50_visible": 0.46153846153846156,
+        "center_precision20_visible": 0.358974358974359,
+        "center_precision20_reported": 0.358974358974359,
+        "center_error_px_median_reported": 26.83281572999747,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": 1.0,
+        "latency_ms_p50": 12.3945,
+        "latency_ms_p95": 16.319224699999996,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 10.0
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.030542,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.7911904240135752,
+        "success_iou50_visible": 0.7948717948717948,
+        "center_precision20_visible": 0.7948717948717948,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.058316117651582296,
+        "availability": 0.5254237288135594,
+        "visible_availability": 0.7948717948717948,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.480333,
+        "latency_ms_p95": 6.068941099999999,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 4.0
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.0115,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.2790681760406386,
+        "success_iou50_visible": 0.3076923076923077,
+        "center_precision20_visible": 0.358974358974359,
+        "center_precision20_reported": 0.8235294117647058,
+        "center_error_px_median_reported": 11.335784048754633,
+        "availability": 0.288135593220339,
+        "visible_availability": 0.4358974358974359,
+        "false_positive_absent": 0.0,
+        "latency_ms_p50": 2.418542,
+        "latency_ms_p95": 20.936796199999996,
+        "recovery_episodes": 1,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 1,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "edge_exit_reenter",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.487375,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Target partly exits the image, disappears, then returns; boxes are clipped."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 39,
+        "absent_updates": 20,
+        "mean_iou_visible": 0.40970889507715214,
+        "success_iou50_visible": 0.358974358974359,
+        "center_precision20_visible": 0.23076923076923078,
+        "center_precision20_reported": 0.23076923076923078,
+        "center_error_px_median_reported": 29.449108645254434,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": 1.0,
+        "latency_ms_p50": 15.935583,
+        "latency_ms_p95": 17.914454399999997,
+        "recovery_episodes": 1,
+        "recovered_episodes": 1,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": 9.0
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.417958,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.840368945440913,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 23.243594058646305,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.585625,
+        "latency_ms_p95": 2.8117997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 20.9775,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7263890430646688,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 23.54782367863321,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 21.32275,
+        "latency_ms_p95": 24.950958099999998,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.7335,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8375727523703601,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.3898305084745763,
+        "center_precision20_reported": 0.3898305084745763,
+        "center_error_px_median_reported": 24.02082429892859,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 17.353542,
+        "latency_ms_p95": 18.344799399999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.262,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.840368945440913,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 23.243594058646305,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.541959,
+        "latency_ms_p95": 2.7449204999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 18.892916,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7263890430646688,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 23.54782367863321,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 21.092041,
+        "latency_ms_p95": 22.992483999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.907917,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8517745837776288,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.4406779661016949,
+        "center_precision20_reported": 0.4406779661016949,
+        "center_error_px_median_reported": 22.999999999999993,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 17.318209,
+        "latency_ms_p95": 18.6706253,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.302917,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.840368945440913,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 23.243594058646305,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.65875,
+        "latency_ms_p95": 2.9674381000000003,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 18.03075,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.7263890430646688,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 23.54782367863321,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.547916,
+        "latency_ms_p95": 22.915866099999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "foreground_texture_drift",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 6.163042,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Stationary broad low-texture destination with independently moving textured foreground inside its box."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8477222933079331,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.423728813559322,
+        "center_precision20_reported": 0.423728813559322,
+        "center_error_px_median_reported": 22.999999999999993,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 17.796541,
+        "latency_ms_p95": 18.9869048,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.280875,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9986835466378284,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.008224036687378446,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.449833,
+        "latency_ms_p95": 2.7162868999999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.313541,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8301072876637763,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.9830508474576272,
+        "center_precision20_reported": 0.9830508474576272,
+        "center_error_px_median_reported": 5.830951894845323,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.410459,
+        "latency_ms_p95": 21.3414288,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.129959,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9515914726892918,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.41421356237309,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.918625,
+        "latency_ms_p95": 16.8824789,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.081208,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9986835466378284,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.008224036687378446,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.254583,
+        "latency_ms_p95": 2.5551034999999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.802333,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8301072876637763,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.9830508474576272,
+        "center_precision20_reported": 0.9830508474576272,
+        "center_error_px_median_reported": 5.830951894845323,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.49525,
+        "latency_ms_p95": 21.5359875,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.278334,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9537656941793011,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.41421356237309,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.112625,
+        "latency_ms_p95": 17.0758828,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.188625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9986835466378284,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.008224036687378446,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.21825,
+        "latency_ms_p95": 2.4568749999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.785292,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8301072876637763,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 0.9830508474576272,
+        "center_precision20_reported": 0.9830508474576272,
+        "center_error_px_median_reported": 5.830951894845323,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.252167,
+        "latency_ms_p95": 21.0822452,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lookalike_distractor",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.616125,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving target shares a pattern with a differently colored nearby distractor."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9422149021275231,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 2.236067977499782,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.876625,
+        "latency_ms_p95": 17.0737875,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.045625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9964026427240118,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.017709367454604934,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.491916,
+        "latency_ms_p95": 2.6839331,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.505542,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.791534864417256,
+        "success_iou50_visible": 0.9830508474576272,
+        "center_precision20_visible": 0.9491525423728814,
+        "center_precision20_reported": 0.9491525423728814,
+        "center_error_px_median_reported": 7.0178344238091,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.428958,
+        "latency_ms_p95": 21.665120799999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.439208,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9152974758211325,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 3.162277660168392,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.999792,
+        "latency_ms_p95": 17.165937499999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.031125,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9964026427240118,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.017709367454604934,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.401125,
+        "latency_ms_p95": 2.6246582999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.12425,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.791534864417256,
+        "success_iou50_visible": 0.9830508474576272,
+        "center_precision20_visible": 0.9491525423728814,
+        "center_precision20_reported": 0.9491525423728814,
+        "center_error_px_median_reported": 7.0178344238091,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.403625,
+        "latency_ms_p95": 21.14315,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.212791,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9674283865865878,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.9999999999999964,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.840833,
+        "latency_ms_p95": 16.9052172,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.05975,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9964026427240118,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.017709367454604934,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.415334,
+        "latency_ms_p95": 2.7147460999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 16.75775,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.791534864417256,
+        "success_iou50_visible": 0.9830508474576272,
+        "center_precision20_visible": 0.9491525423728814,
+        "center_precision20_reported": 0.9491525423728814,
+        "center_error_px_median_reported": 7.0178344238091,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 20.415958,
+        "latency_ms_p95": 21.858637199999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "lighting_change",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.666375,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "seed": 42,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "initialization": "ground_truth_box",
+        "semantics_evaluated": false,
+        "box_convention": "full_target_rectangle_during_partial_occlusion_clipped_at_image_edges",
+        "description": "Moving textured target under smoothly varying illumination."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9124819081557807,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 3.1622776601683684,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.918125,
+        "latency_ms_p95": 16.742108699999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    }
+  ],
+  "limitations": [
+    "Tracking only: initial boxes are supplied; Gemma grounding accuracy is not evaluated.",
+    "Depth, obstacle checks, communication, and controller execution are excluded.",
+    "Video decoding/resizing and file writes are excluded from update timing; adapter color conversion is included.",
+    "Synthetic sequences are controlled diagnostics, not real-flight accuracy evidence.",
+    "Single continuous initialization; no ground-truth resets or re-grounding.",
+    "Only tracker state is tested; navigation-engine timeouts and command leases are excluded.",
+    "Recovery delay 0 means correct localization on the first visible frame after a fully absent interval.",
+    "Center precision is measured at the benchmark resolution; initialization frame is excluded.",
+    "Standard tracker confidence is unavailable; current confidence is appearance consistency, not calibrated semantic accuracy."
+  ]
+}

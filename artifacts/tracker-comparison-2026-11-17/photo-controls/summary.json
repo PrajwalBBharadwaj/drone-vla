@@ -1,0 +1,866 @@
+{
+  "protocol": "box_initialized_tracking_v1",
+  "settings": {
+    "trackers": [
+      "current",
+      "csrt",
+      "mil"
+    ],
+    "seed": 42,
+    "repeats": 3,
+    "threads": 1,
+    "opencv": "4.11.0",
+    "numpy": "2.0.2",
+    "python": "3.9.6",
+    "platform": "macOS-14.5-arm64-arm-64bit",
+    "synthetic": true,
+    "source": "photo_affine_control",
+    "frame_count": 60
+  },
+  "overall": {
+    "current": {
+      "updates": 354,
+      "visible_updates": 354,
+      "absent_updates": 0,
+      "mean_iou_visible": 0.952930656057164,
+      "success_iou50_visible": 1.0,
+      "center_precision20_visible": 1.0,
+      "center_precision20_reported": 1.0,
+      "center_error_px_median_reported": 0.4299086561166279,
+      "availability": 1.0,
+      "visible_availability": 1.0,
+      "false_positive_absent": null,
+      "latency_ms_p50": 2.214604,
+      "latency_ms_p95": 2.6625023,
+      "recovery_episodes": 0,
+      "recovered_episodes": 0,
+      "failed_recovery_episodes": 0,
+      "recovery_frames_median": null
+    },
+    "csrt": {
+      "updates": 354,
+      "visible_updates": 354,
+      "absent_updates": 0,
+      "mean_iou_visible": 0.9149329050137189,
+      "success_iou50_visible": 1.0,
+      "center_precision20_visible": 1.0,
+      "center_precision20_reported": 1.0,
+      "center_error_px_median_reported": 1.4938218039864948,
+      "availability": 1.0,
+      "visible_availability": 1.0,
+      "false_positive_absent": null,
+      "latency_ms_p50": 15.2028955,
+      "latency_ms_p95": 16.76909835,
+      "recovery_episodes": 0,
+      "recovered_episodes": 0,
+      "failed_recovery_episodes": 0,
+      "recovery_frames_median": null
+    },
+    "mil": {
+      "updates": 354,
+      "visible_updates": 354,
+      "absent_updates": 0,
+      "mean_iou_visible": 0.8798426489938148,
+      "success_iou50_visible": 1.0,
+      "center_precision20_visible": 1.0,
+      "center_precision20_reported": 1.0,
+      "center_error_px_median_reported": 1.8360283214881967,
+      "availability": 1.0,
+      "visible_availability": 1.0,
+      "false_positive_absent": null,
+      "latency_ms_p50": 15.823604,
+      "latency_ms_p95": 17.2256351,
+      "recovery_episodes": 0,
+      "recovered_episodes": 0,
+      "failed_recovery_episodes": 0,
+      "recovery_frames_median": null
+    }
+  },
+  "runs": [
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 9.780167,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9536068992551393,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.40478329247502887,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 1.61075,
+        "latency_ms_p95": 2.0549338999999986,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 18.873833,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.891655645265324,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.2861283920729165,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 14.012709,
+        "latency_ms_p95": 16.182691699999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 6.430541,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9361010650913911,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.4722344039352893,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.680458,
+        "latency_ms_p95": 17.140620799999994,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.242333,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9536068992551393,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.40478329247502887,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 1.606084,
+        "latency_ms_p95": 1.8129540999999998,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 10.27775,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.891655645265324,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.2861283920729165,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 13.940083,
+        "latency_ms_p95": 14.8432584,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.058416,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9198232459874345,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.4352872552883342,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.49225,
+        "latency_ms_p95": 17.0107914,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.143959,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9536068992551393,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.40478329247502887,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 1.625416,
+        "latency_ms_p95": 1.9123912999999997,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 10.477,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.891655645265324,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.2861283920729165,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 13.975958,
+        "latency_ms_p95": 14.825362799999999,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_car_pan",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.795666,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_1.jpeg",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8770859050354961,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 3.080297298699658,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.691541,
+        "latency_ms_p95": 16.9387914,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "current",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.533542,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9522544128591884,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.5239350510544615,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.548084,
+        "latency_ms_p95": 2.7340159999999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "csrt",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 14.456916,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9382101647621137,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 2.3264356151946632,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.908834,
+        "latency_ms_p95": 16.857116699999995,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "mil",
+      "repeat": 0,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 6.379084,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8498420033245248,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 2.471901596083108,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.818583,
+        "latency_ms_p95": 16.9244837,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "current",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.240833,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9522544128591884,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.5239350510544615,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.354625,
+        "latency_ms_p95": 2.6552795,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "csrt",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 11.855084,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9382101647621137,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 2.3264356151946632,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.937958,
+        "latency_ms_p95": 17.257658599999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "mil",
+      "repeat": 1,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.462125,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.8465880049050785,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 4.156883237880989,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.117958,
+        "latency_ms_p95": 17.1716209,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "current",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 1.472917,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9522544128591884,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 0.5239350510544615,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 2.438,
+        "latency_ms_p95": 2.6339412999999996,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "csrt",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 12.040625,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.9382101647621137,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 2.3264356151946632,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 15.847834,
+        "latency_ms_p95": 17.6187203,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    },
+    {
+      "sequence": "photo_facade_zoom",
+      "tracker": "mil",
+      "repeat": 2,
+      "image_size_px": [
+        448,
+        252
+      ],
+      "initialization_ms": 5.522167,
+      "initialization_error": null,
+      "metadata": {
+        "synthetic": true,
+        "kind": "photo_affine_control",
+        "image": "test_image_2.png",
+        "initialization": "manually_chosen_box",
+        "semantics_evaluated": false,
+        "image_size_px": [
+          448,
+          252
+        ],
+        "box_convention": "affine_transform_of_initial_region_clipped_at_image_edges",
+        "description": "Controlled affine motion of a real still image; no real camera/video dynamics."
+      },
+      "metrics": {
+        "updates": 59,
+        "visible_updates": 59,
+        "absent_updates": 0,
+        "mean_iou_visible": 0.849615669618964,
+        "success_iou50_visible": 1.0,
+        "center_precision20_visible": 1.0,
+        "center_precision20_reported": 1.0,
+        "center_error_px_median_reported": 1.821146808096157,
+        "availability": 1.0,
+        "visible_availability": 1.0,
+        "false_positive_absent": null,
+        "latency_ms_p50": 16.446333,
+        "latency_ms_p95": 17.458884,
+        "recovery_episodes": 0,
+        "recovered_episodes": 0,
+        "failed_recovery_episodes": 0,
+        "recovery_frames_median": null
+      }
+    }
+  ],
+  "limitations": [
+    "Tracking only: initial boxes are supplied; Gemma grounding accuracy is not evaluated.",
+    "Depth, obstacle checks, communication, and controller execution are excluded.",
+    "Video decoding/resizing and file writes are excluded from update timing; adapter color conversion is included.",
+    "Synthetic sequences are controlled diagnostics, not real-flight accuracy evidence.",
+    "Single continuous initialization; no ground-truth resets or re-grounding.",
+    "Only tracker state is tested; navigation-engine timeouts and command leases are excluded.",
+    "Recovery delay 0 means correct localization on the first visible frame after a fully absent interval.",
+    "Center precision is measured at the benchmark resolution; initialization frame is excluded.",
+    "Standard tracker confidence is unavailable; current confidence is appearance consistency, not calibrated semantic accuracy."
+  ]
+}

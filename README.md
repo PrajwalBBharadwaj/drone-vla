@@ -1,5 +1,8 @@
 # drone-vla
 
+For measured offline comparisons of the current tracker with CSRT and MIL, see
+[Controlled tracking comparison](TRACKING_COMPARISON.md).
+
 For continuous camera navigation, native bridge build/deployment, and timing
 instrumentation, see [Persistent camera navigation](NAVIGATION.md). It grounds a
 destination once and uses fresh-frame tracking/depth for subsequent commands.
